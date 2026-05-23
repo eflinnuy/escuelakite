@@ -1,0 +1,38 @@
+/* Configuración de Tailwind (vía CSS) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --kite-blue: #0F172A;
+        --kite-accent: #FB923C;
+        --kite-cyan: #22D3EE;
+    }
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #fff, #FB923C);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.float-anim { 
+    animation: float 4s ease-in-out infinite; 
+}
+
+img { 
+    color: transparent; 
+}
